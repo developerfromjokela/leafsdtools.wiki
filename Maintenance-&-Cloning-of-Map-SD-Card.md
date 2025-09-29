@@ -77,7 +77,7 @@ Restoring a backup image is reversal of step 4.
 3. Pick your backup file
 4. Press Write
 
-After successful write, you may proceed to update the maps with latest available data, by following this guide: [TODO].
+After successful write, you may proceed to update the maps with latest available data, by following this guide: [Updating Map Data](https://github.com/developerfromjokela/leafsdtools/wiki/Updating-Map-Data#downloading-latest-maps).
 Follow to step 6 to re-lock both SD cards, after which they become usable on the navi unit.
 
 ## 6. Re-locking the cards
