@@ -55,7 +55,9 @@ When prompted to insert your original Map SD into slot A, tilt the screen and in
 
 ## 4. Making a backup image
 
-After successful unlock, the SD card will be recognised by a computer. Map files are visible in file manager, but SD card has hidden system partitions that need to be backed up. To make a full backup image, use program [ImageUSB from osforensics](https://www.osforensics.com/tools/write-usb-images.html).
+After successful unlock, the SD card will be recognised by a computer. Map files are visible in file manager, but SD card has hidden system partitions that need to be backed up. To make a full backup image, use program [ImageUSB from osforensics](https://www.osforensics.com/tools/write-usb-images.html) for Windows. 
+
+**For Linux and Mac, use DD command `sudo dd if=<sd device> of=myfilename.img bs=10M status=progress`**
 
 ![ImageUSB](https://www.osforensics.com/img/imageusb-screenshot.png)
 
@@ -71,6 +73,9 @@ Once finished, you now have full image backup of your Map SD.
 
 Restoring a backup image is reversal of step 4.   
 ![ImageUSB](https://www.osforensics.com/img/imageusb-screenshot.png)
+
+
+**For Linux and Mac, use DD command `sudo dd if=myfilename.img of=<sd device> bs=10M status=progress`**
 
 1. Select your SD card reader with new Map SD card (not the original!)
 2. Choose "Write image to USB Drive"
