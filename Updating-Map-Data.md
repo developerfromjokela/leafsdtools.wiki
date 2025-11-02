@@ -13,7 +13,7 @@ Download latest map data archive from [https://files.viaaq.eu/maps/](https://fil
 
 Extract the archive on your computer.
 
->  **WARNING!** $\color{Red}{\textsf{Mismatching regions (US -> EU) has not been tested, most likely it won't work. Try at your own risk!}}$
+>  **WARNING!** $\color{Red}{\textsf{Mismatching regions (example: US -> EU, JP -> US, JP -> EU) has not been tested, most likely it won't work. Try at your own risk!}}$
 
 ## Copying the files
 ![Directory structure](https://github.com/user-attachments/assets/072959ce-8e51-453e-8dd0-6df9cafd5410)
