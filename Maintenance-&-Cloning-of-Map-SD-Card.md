@@ -16,7 +16,7 @@ Table of contents:
 ## 1. Prerequisites
 This guide covers CARWINGS navigation units with two SD Card slots, this guide is not compatible with newer NissanConnect navigation units. Separate guide will be posted later.
 
-If your SD card is not functioning or missing, please follow this guide: [TODO]
+If your SD card is not functioning or missing, please follow this guide: [Booting LeafSDTools without working SD Card](https://github.com/developerfromjokela/leafsdtools/wiki/Booting-LeafSDTools-without-working-SD-card-(test-mode-pin,-QY7XXX))
 
 ### 1.1. Flashing LeafSDTools
 > To get original SD card unlocked, you will need a SD card for running the tool with minimum capacity of 10 GB. It will be necessary only for running the utility and doesn't need to be left in the car.
