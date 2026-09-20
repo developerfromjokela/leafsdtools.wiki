@@ -29,6 +29,6 @@ You can try holding the wire in place or you could wrap the wire with electrical
 
 The wire needs to be connected to ground, simplest way is to just touch the chassis of navi unit. Then proceed to turn on the navi. If successful, LeafSDTools will boot and you can release the cable. 
 
-From here you can lock your new replacement/clone SD, re-lock original MAP SD, etc.
+From here you can lock your new replacement/clone SD, re-lock original MAP SD, disable SECURE screen using Disable Immo function, etc.
 Some stock SD images are available [here](https://files.viaaq.eu/sd-images/).
 
