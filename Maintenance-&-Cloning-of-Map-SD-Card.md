@@ -19,11 +19,11 @@ This guide covers CARWINGS navigation units with two SD Card slots, this guide i
 If your SD card is not functioning or missing, please follow this guide: [Booting LeafSDTools without working SD Card](https://github.com/developerfromjokela/leafsdtools/wiki/Booting-LeafSDTools-without-working-SD-card-(test-mode-pin,-QY7XXX))
 
 ### 1.1. Flashing LeafSDTools
-> To get original SD card unlocked, you will need a SD card for running the tool with minimum capacity of 10 GB. It will be necessary only for running the utility and doesn't need to be left in the car.
+> To get original SD card unlocked, you will need a SD card for running the tool with minimum capacity of 1 GB. It will be necessary only for running the utility and doesn't need to be left in the car.
 
 > It is also recommended to backup the card and use a spare SD card as new Map SD-card, while keeping the original safe as a backup. For new Map SD, it is highly recommended to choose a reputable brand, like Lexar, Verbatim and some of Kingston models. If available, preferably full-size SD Card without microSD conversion. Performance issues with lower quality cards can occur in extreme heat or cold.
 
-1. Use disk image writer utility like Rufus, balenaEtcher, Win32DiskImager, etc. For ease of use and compatibility, balenaEtcher is way to go with support on Windows, Linux and macOS.
+1. Use disk image writer utility like [LeafSDTools Companion](https://github.com/developerfromjokela/leafsdtools_companion/), Rufus, balenaEtcher, Win32DiskImager, etc. For ease of use and compatibility, balenaEtcher is way to go with support on Windows, Linux and macOS.
 2. Download latest image from [here](https://github.com/developerfromjokela/leafsdtools/releases/latest).
 3. Uncompress the archive and select .img file from archive as disk image to be flashed.
 4. Once flashed on to the SD card, no further steps are required.
